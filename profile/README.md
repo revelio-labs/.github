@@ -10,7 +10,7 @@ Revelio Labs uses advanced data science and statistical modeling to transform pu
 
 | Resource | Coverage | Access |
 |---|---|---|
-| **[Revelio Public Labor Statistics (RPLS)](https://github.com/revelio-labs/revelio-public-labor-statistics)** | U.S. monthly employment, job openings, hiring & attrition, advertised salaries, and WARN mass-layoff notices, plus harmonized indicators across 170+ countries | GitHub CSVs (`CC BY 4.0`) |
+| **[Revelio Public Labor Statistics (RPLS)](https://github.com/revelio-labs/revelio-public-labor-statistics)** | U.S. monthly employment, job openings, hiring & attrition, advertised salaries, and WARN mass-layoff notices, plus harmonized indicators across 170+ countries | GitHub CSVs (`CC BY 4.0`) / [Zenodo DOI](https://doi.org/10.5281/zenodo.24942756) |
 | **[RPLS U.S. on Hugging Face](https://huggingface.co/datasets/RevelioLabs/revelio-public-labor-statistics)** | 38 U.S. monthly tables by national, NAICS sector, SOC occupation, and state | Hugging Face Datasets |
 | **[RPLS Global on Hugging Face](https://huggingface.co/datasets/RevelioLabs/revelio-public-labor-statistics-global)** | Harmonized national monthly employment, job postings, and advertised salaries across 170+ countries | Hugging Face Datasets |
 | **[Interactive Reports & Methodology](https://www.reveliolabs.com/public-labor-statistics)** | Monthly charts, press releases, and BLS validation methodology | `reveliolabs.com` |
